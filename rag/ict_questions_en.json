@@ -1,0 +1,672 @@
+[
+  {
+    "question": "Explain the difference between O(n) and O(log n) time complexity, with an example of each.",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "When would you choose a hash map over a balanced binary search tree?",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Describe how you would detect a cycle in a linked list.",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "What is the trade-off between time and space complexity, and when have you optimized one at the cost of the other?",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Explain the difference between depth-first and breadth-first search and when each is preferable.",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "How would you find the k largest elements in a very large array efficiently?",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "What is dynamic programming, and how do you recognize a problem that can use it?",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Describe a problem you solved by improving a brute-force solution into a more efficient one.",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Explain how a hash collision is handled and why it matters for performance.",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "What is the difference between a stack and a queue, and give a real use case for each?",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "How would you reverse a linked list in place?",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Explain the concept of recursion and a case where an iterative solution is better.",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "What sorting algorithm would you use for nearly-sorted data, and why?",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "How do you approach a coding problem you have never seen before?",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Describe the difference between an array and a linked list in terms of access and insertion cost.",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "What is amortized time complexity, and where have you seen it apply?",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "How would you detect and handle duplicate entries in a large dataset?",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Explain the difference between greedy and dynamic-programming approaches with an example.",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "What is a binary heap and what operations is it good for?",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "How would you design an algorithm to find the shortest path in a weighted graph?",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "When you optimize code, how do you decide what to optimize first?",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Explain Big-O, Big-Theta, and Big-Omega and how they differ.",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "How would you check whether two strings are anagrams efficiently?",
+    "category": "technical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "Describe a time you had to reason through a tricky edge case in your logic.",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "What does it mean for a sorting algorithm to be stable, and when does stability matter?",
+    "category": "analytical",
+    "topic": "algorithms"
+  },
+  {
+    "question": "What is a database index, and how does it speed up reads while affecting writes?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "Explain the difference between SQL and NoSQL databases and when you would choose each.",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "What are ACID properties, and why do they matter for transactions?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "Describe database normalization and a case where you might denormalize.",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "What is the difference between an inner join and a left join?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "How would you diagnose and fix a slow SQL query?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "Explain the difference between a primary key and a foreign key.",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "What is a deadlock in a database, and how can it be prevented?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "When would you use a composite index, and how does column order matter?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "Explain the difference between optimistic and pessimistic locking.",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "What is database sharding, and what problems does it introduce?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "How do transactions handle concurrent access to the same row?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "What is the N+1 query problem, and how do you avoid it?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "Explain the difference between a clustered and a non-clustered index.",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "How would you design a schema for a simple e-commerce order system?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "What is eventual consistency, and when is it acceptable?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "How do you decide between storing data as JSON versus normalized tables?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "What strategies do you use to back up and restore a production database safely?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "Explain what a transaction isolation level is and name one trade-off it controls.",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "How would you migrate a large table schema with minimal downtime?",
+    "category": "technical",
+    "topic": "databases"
+  },
+  {
+    "question": "Explain the difference between a process and a thread.",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is the difference between TCP and UDP, and when would you use each?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "Describe what happens, step by step, when you type a URL into a browser and press enter.",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is a race condition, and how do you prevent it?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "Explain the difference between concurrency and parallelism.",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is a deadlock, and what conditions are required for one to occur?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "Describe the difference between a mutex and a semaphore.",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is the role of DNS, and what happens when a lookup fails?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "Explain the difference between HTTP and HTTPS.",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is the difference between stack memory and heap memory?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "How does an operating system decide which process to run next?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is a context switch, and why does it have a cost?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "Explain the difference between blocking and non-blocking I/O.",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What do HTTP status codes mean, and when do 4xx versus 5xx apply?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is the benefit of a thread pool over creating threads on demand?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "Describe how a TCP three-way handshake works.",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is virtual memory, and why is it useful?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "Explain the difference between synchronous and asynchronous communication.",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What is the difference between a port and an IP address?",
+    "category": "technical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "How would you debug a service that intermittently becomes unresponsive?",
+    "category": "analytical",
+    "topic": "networking_os"
+  },
+  {
+    "question": "What are the core principles of a RESTful API?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "Explain the difference between authentication and authorization.",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "How would you design a URL-shortening service?",
+    "category": "analytical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is caching, and what are the risks of serving stale data?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "Explain the difference between horizontal and vertical scaling.",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is a load balancer, and what strategies can it use to distribute traffic?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "How do you implement rate limiting in an API?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is the difference between a monolith and a microservices architecture?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "How would you design an API so it stays backward compatible as it evolves?",
+    "category": "analytical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is idempotency, and why does it matter for API design?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "Explain the difference between PUT and PATCH in HTTP.",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "How would you handle very large file uploads in a web service?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is a message queue, and when would you introduce one?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "How do you secure secrets and credentials in a backend application?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is the purpose of a reverse proxy?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "How would you approach designing a system to handle a sudden traffic spike?",
+    "category": "analytical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is the difference between server-side and client-side rendering?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "How do you ensure data consistency across multiple services?",
+    "category": "analytical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is a webhook, and how is it different from polling?",
+    "category": "technical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "How would you design pagination for an API returning millions of records?",
+    "category": "analytical",
+    "topic": "web_backend"
+  },
+  {
+    "question": "What is SQL injection, and how do you prevent it?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "Explain the difference between hashing and encryption.",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "What is cross-site scripting (XSS), and how do you mitigate it?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "How do you safely store user passwords?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "What is the principle of least privilege, and how do you apply it?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "How do you approach reviewing another developer's code?",
+    "category": "collaboration",
+    "topic": "security_quality"
+  },
+  {
+    "question": "What makes a good unit test, and what should it avoid?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "What is the difference between unit, integration, and end-to-end tests?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "How do you decide what to log and what not to log?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "What is a CSRF attack, and how is it prevented?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "How do you handle error cases gracefully in production code?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "What is technical debt, and how do you decide when to pay it down?",
+    "category": "analytical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "How do you keep your code maintainable for the next developer?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "What is the purpose of code review beyond catching bugs?",
+    "category": "collaboration",
+    "topic": "security_quality"
+  },
+  {
+    "question": "How do you validate and sanitize untrusted user input?",
+    "category": "technical",
+    "topic": "security_quality"
+  },
+  {
+    "question": "Tell me about a time you disagreed with a teammate and how you resolved it.",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you explain a complex technical concept to a non-technical stakeholder?",
+    "category": "communication",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe a situation where you had to give difficult feedback to a colleague.",
+    "category": "communication",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you handle a situation where requirements are unclear or keep changing?",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a time you collaborated with someone whose working style differed from yours.",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you make sure everyone on a team is aligned on a decision?",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe a conflict within your team and how it was resolved.",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you handle receiving critical feedback on your work?",
+    "category": "communication",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a time you helped a struggling teammate.",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you communicate progress and blockers to your team?",
+    "category": "communication",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe a time you had to persuade others to adopt your approach.",
+    "category": "communication",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you ensure clarity when writing documentation or technical messages?",
+    "category": "communication",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a time a miscommunication caused a problem and what you learned.",
+    "category": "communication",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you balance speaking up with listening in team discussions?",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe how you adapt your communication style for different audiences.",
+    "category": "communication",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you work effectively with a difficult or unresponsive team member?",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a time you took the initiative to improve how your team works together.",
+    "category": "collaboration",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a time you had to learn a new technology quickly for a project.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you stay current with new tools and developments in your field?",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe your most challenging project and the role you played in it.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a time you failed and what you learned from it.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you approach a task that requires skills you do not yet have?",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe a project where you contributed beyond your assigned role.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "What is something technical you taught yourself recently, and how did you go about it?",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a project you are most proud of and why.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you handle situations where you are out of your depth?",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe a time you had to adapt quickly to an unexpected change.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "What do you do when you stay stuck on a problem for a long time?",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a time you received constructive criticism and acted on it.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you measure your own growth as a developer?",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe a habit or routine you use to keep learning new skills.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Tell me about a project that did not go as planned and how you responded.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "How do you decide which new skills are worth investing your time in?",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  },
+  {
+    "question": "Describe a time you stepped outside your comfort zone professionally.",
+    "category": "learning_agility",
+    "topic": "behavioral"
+  }
+]

@@ -1,0 +1,843 @@
+{"q": "순열 & 조합", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/순열 & 조합"}
+{"q": "비트마스크(BitMask)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/비트마스크(BitMask)"}
+{"q": "이분 탐색(Binary Search)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/Binary Search"}
+{"q": "Comparison Sort", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/Sort_Counting"}
+{"q": "동적 계획법 (Dynamic Programming)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/동적 계획법 (Dynamic Programming)"}
+{"q": "간단하지만 알면 좋은 최적화들", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/간단하지만 알면 좋은 최적화들"}
+{"q": "DFS & BFS", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/DFS & BFS"}
+{"q": "알고리즘(코딩테스트) 문제 접근법", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/README"}
+{"q": "LIS (Longest Increasing Sequence)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/LIS (Longest Increasing Sequence)"}
+{"q": "SAMSUNG Software PRO등급 준비", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/SAMSUNG Software PRO등급 준비"}
+{"q": "힙 소트(Heap Sort)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/HeapSort"}
+{"q": "Hash Table 구현하기", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/Hash Table 구현하기"}
+{"q": "LCA(Lowest Common Ancestor) 알고리즘", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/LCA(Lowest Common Ancestor)"}
+{"q": "머지 소트(Merge Sort)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/MergeSort"}
+{"q": "다익스트라(Dijkstra) 알고리즘", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/다익스트라(Dijkstra)"}
+{"q": "최대공약수 & 최소공배수", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/최대공약수 & 최소공배수"}
+{"q": "프로 준비법", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm/professional/프로 준비법"}
+{"q": "가비지 컬렉션이란?", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Interview/[Java] Interview List"}
+{"q": "폰 노이만 구조", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Linux/Von Neumann Architecture"}
+{"q": "퍼미션(Permisson) 활용", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Linux/Permission"}
+{"q": "리눅스 기본 명령어", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Linux/Linux Basic Command"}
+{"q": "GitHub 저장소(repository) 미러링", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "ETC/GitHub 저장소(repository) 미러링"}
+{"q": "Git vs GitHub vs GitLab Flow", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "ETC/Git vs GitHub vs GitLab Flow"}
+{"q": "Git Commit Message Convention", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "ETC/Git Commit Message Convention"}
+{"q": "Javascript와 Node.js로 Git을 통해 협업하기", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "인성/협업", "raw_topic": "ETC/Collaborate with Git on Javascript and Node.js"}
+{"q": "GitHub Fork로 협업하기", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "인성/협업", "raw_topic": "ETC/GitHub Fork로 협업하기"}
+{"q": "디자인 패턴 Template Method Pattern", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/Design Pattern_Template Method"}
+{"q": "어댑터 패턴", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/Adapter Pattern"}
+{"q": "Design Pattern - Adapter Pattern", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/Design Pattern_Adapter"}
+{"q": "스트레티지 패턴(Strategy Pattern)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/Strategy Pattern"}
+{"q": "Composite Pattern", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Design Pattern/Composite Pattern"}
+{"q": "옵저버 패턴(Observer pattern)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/Observer pattern"}
+{"q": "[Design Pattern] 개요", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/[Design Pattern] Overview"}
+{"q": "싱글톤 패턴이란?", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/Singleton Pattern"}
+{"q": "Design Pattern - Factory Method Pattern", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/Design Pattern_Factory Method"}
+{"q": "An overview of design pattern - SOLID, GRASP", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "디자인패턴", "raw_topic": "Design Pattern/SOLID"}
+{"q": "자바 가상 머신(Java Virtual Machine)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[java] 자바 가상 머신(Java Virtual Machine)"}
+{"q": "Closure", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Language/[Javascript] Closure"}
+{"q": "Java에서의 Thread", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Language/[java] Java에서의 Thread"}
+{"q": "Java 8", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[java] Java major feature changes"}
+{"q": "C언어 컴파일 과정", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Language/[c] C언어 컴파일 과정"}
+{"q": "Casting(업캐스팅 & 다운캐스팅)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[java] Casting(업캐스팅 & 다운캐스팅)"}
+{"q": "컴포지션(Composition)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Language/[Java] 컴포지션(Composition)"}
+{"q": "ES2015+ 요약 정리", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Language/[Javascript] ES2015+ 요약 정리"}
+{"q": "가상 함수(virtual function)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Language/[C++] 가상 함수(virtual function)"}
+{"q": "JAVA Stream", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[java] Stream"}
+{"q": "파이썬 매크로", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Language/[Python] 매크로 라이브러리"}
+{"q": "얕은 복사 vs 깊은 복사", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Language/[Cpp] shallow copy vs deep copy"}
+{"q": "입출력 실행속도 줄이는 법", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Language/[C++] 입출력 실행속도 줄이는 법"}
+{"q": "직렬화(Serialization)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[Java] 직렬화(Serialization)"}
+{"q": "Java 8 정리", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[Java] Java 8 정리"}
+{"q": "String, StringBuffer, StringBuilder", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[java] String StringBuilder StringBuffer 차이"}
+{"q": "데이터 타입", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Language/[Javascript] 데이터 타입"}
+{"q": "동적할당", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Language/[C] 동적할당"}
+{"q": "포인터(Pointer)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "언어/기타", "raw_topic": "Language/[C] 포인터(Pointer)"}
+{"q": "Record", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[java] Record"}
+{"q": "Vector Container", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "DevOps/인프라", "raw_topic": "Language/[C++] Vector Container"}
+{"q": "구조체 메모리 크기 (Struct Memory Size)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Language/[C] 구조체 메모리 크기 계산"}
+{"q": "Object 클래스 wait, notify, notifyAll", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[Java] wait notify notifyAll"}
+{"q": "오토 박싱 & 오토 언박싱", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[Java] Auto Boxing & Unboxing"}
+{"q": "Call by value와 Call by reference", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[java] Call by value와 Call by reference"}
+{"q": "Interned String in Java", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[Java] Interned String in JAVA"}
+{"q": "Java 고유 락 (Intrinsic Lock)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Language/[Java] Intrinsic Lock"}
+{"q": "Object Prototype", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[Javasript] Object Prototype"}
+{"q": "자바 컴파일과정", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Language/[java] 자바 컴파일 과정"}
+{"q": "Vue.js와 React의 차이", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/Vue.js와 React의 차이"}
+{"q": "Web Server와 WAS의 차이", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/Web Server와 WAS의 차이"}
+{"q": "Logging Level", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/Logging Level"}
+{"q": "브라우저 동작 방법", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/브라우저 동작 방법"}
+{"q": "UI와 UX", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/UI와 UX"}
+{"q": "Cookie & Session", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/Cookie & Session"}
+{"q": "PWA (Progressive Web App)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/PWA (Progressive Web App)"}
+{"q": "CSR & SSR", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/CSR & SSR"}
+{"q": "REST API", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Web/[Web] REST API"}
+{"q": "API Key", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/인증방식"}
+{"q": "OAuth", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/OAuth"}
+{"q": "CSRF & XSS", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/CSRF & XSS"}
+{"q": "HTTP Request Methods", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Web/HTTP Request Methods"}
+{"q": "JWT (JSON Web Token)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/JWT(JSON Web Token)"}
+{"q": "네이티브 앱 & 웹 앱 & 하이브리드 앱", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/네이티브 앱 & 웹 앱 & 하이브리드 앱"}
+{"q": "HTTP status code", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Web/HTTP status code"}
+{"q": "프로젝트 연동하기", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/[Travis CI] 프로젝트 연동하기"}
+{"q": "Nuxt.js", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Web/Nuxt.js"}
+{"q": "Vue.js 라이프사이클 이해하기", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/Vue/Vue.js 라이프사이클 이해하기"}
+{"q": "Vue.js + Firebase로 페이스북(facebook) 로그인 연동하기", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/Vue/Vue.js + Firebase로 페이스북(facebook) 로그인 연동하기"}
+{"q": "Vue CLI + Spring Boot 연동하여 환경 구축하기", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/Vue/Vue CLI + Spring Boot 연동하여 환경 구축하기"}
+{"q": "Vue.js + Firebase로 이메일 회원가입/로그인 구현", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/Vue/Vue.js + Firebase로 이메일 회원가입로그인 구현"}
+{"q": "더티 체킹 (Dirty Checking)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Web/Spring/[Spring Data JPA] 더티 체킹 (Dirty Checking)"}
+{"q": "Bean Scope", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Web/Spring/[Spring] Bean Scope"}
+{"q": "SpringApplication", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Web/Spring/[Spring Boot] SpringApplication"}
+{"q": "Test Code", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Web/Spring/[Spring Boot] Test Code"}
+{"q": "Spring MVC Framework", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Web/Spring/Spring MVC"}
+{"q": "Spring Security - Authentication and Authorization", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Web/Spring/Spring Security - Authentication and Authorization"}
+{"q": "Fragment", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/React/React Fragment"}
+{"q": "React & Spring Boot 연동해보기!", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/React/React & Spring Boot 연동하여 환경 구축하기"}
+{"q": "React Hook", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "React/프론트", "raw_topic": "Web/React/React Hook"}
+{"q": "스프링 부트 배포 스크립트 생성", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "DevOps/인프라", "raw_topic": "Web/DevOps/[AWS] 스프링 부트 배포 스크립트 생성"}
+{"q": "시스템 규모 확장", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "DevOps/인프라", "raw_topic": "Web/DevOps/시스템 규모 확장"}
+{"q": "페이지 교체 알고리즘", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Computer Science/Operating System/Page Replacement Algorithm"}
+{"q": "PCB & Context Switching", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/PCB & Context Switcing"}
+{"q": "[Operating System] System Call", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/[OS] System Call (Fork Wait Exec)"}
+{"q": "데드락 (DeadLock, 교착 상태)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/DeadLock"}
+{"q": "프로세스 & 스레드", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/Process vs Thread"}
+{"q": "페이징과 세그먼테이션", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/Paging and Segmentation"}
+{"q": "IPC(Inter Process Communication)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/IPC(Inter Process Communication)"}
+{"q": "세마포어(Semaphore) & 뮤텍스(Mutex)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/Semaphore & Mutex"}
+{"q": "프로세스의 주소 공간", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/Process Address Space"}
+{"q": "CPU Scheduling", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/CPU Scheduling"}
+{"q": "운영 체제란 무엇인가?", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/Operation System"}
+{"q": "인터럽트(Interrupt)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/Interrupt"}
+{"q": "메인 메모리(main memory)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/Memory"}
+{"q": "파일 시스템(File System)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/File System"}
+{"q": "Race Condition", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Operating System/Race Condition"}
+{"q": "DB 트랜잭션(Transaction)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/Transaction"}
+{"q": "저장 프로시저(Stored PROCEDURE)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/저장 프로시저(Stored PROCEDURE)"}
+{"q": "Anomaly", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/[DB] Anomaly"}
+{"q": "정규화(Normalization)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/정규화(Normalization)"}
+{"q": "JOIN", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/[Database SQL] JOIN"}
+{"q": "Index(인덱스)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/[DB] Index"}
+{"q": "SQL과 NOSQL의 차이", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/SQL과 NOSQL의 차이"}
+{"q": "Redis", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/Redis"}
+{"q": "트랜잭션 격리 수준(Transaction Isolation Level)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/Transaction Isolation Level"}
+{"q": "SQL Injection", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "데이터베이스", "raw_topic": "Computer Science/Database/SQL Injection"}
+{"q": "배열 (Array)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/Array"}
+{"q": "해시(Hash)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/Hash"}
+{"q": "트라이(Trie)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/Trie"}
+{"q": "스택(Stack)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/Stack & Queue"}
+{"q": "자료구조", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/README"}
+{"q": "Linked List", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/Linked List"}
+{"q": "Tree", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/Tree"}
+{"q": "힙(Heap)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/Heap"}
+{"q": "이진탐색트리 (Binary Search Tree)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Computer Science/Data Structure/Binary Search Tree"}
+{"q": "Array vs ArrayList vs LinkedList", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/Array vs ArrayList vs LinkedList"}
+{"q": "B Tree & B+ Tree", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "자료구조", "raw_topic": "Computer Science/Data Structure/B Tree & B+ Tree"}
+{"q": "클린코드와 리팩토링", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "인성/협업", "raw_topic": "Computer Science/Software Engineering/Clean Code & Refactoring"}
+{"q": "마이크로서비스 아키텍처(MSA)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "최신기술", "raw_topic": "Computer Science/Software Engineering/마이크로서비스 아키텍처(MSA)"}
+{"q": "클린코드(Clean Code) & 시큐어코딩(Secure Coding)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "인성/협업", "raw_topic": "Computer Science/Software Engineering/클린코드(Clean Code) & 시큐어코딩(Secure Coding)"}
+{"q": "객체지향 프로그래밍", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Software Engineering/Object-Oriented Programming"}
+{"q": "애자일(Agile)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Software Engineering/애자일(Agile)"}
+{"q": "함수형 프로그래밍", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Software Engineering/Fuctional Programming"}
+{"q": "데브옵스(DevOps)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "DevOps/인프라", "raw_topic": "Computer Science/Software Engineering/데브옵스(DevOps)"}
+{"q": "0 Software Development Life Cycle (SDLC)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Software Engineering/애자일(Agile)2"}
+{"q": "써드 파티(3rd party)란?", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Software Engineering/써드파티(3rd party)란"}
+{"q": "TDD(Test Driven Development)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "테스트", "raw_topic": "Computer Science/Software Engineering/TDD(Test Driven Development)"}
+{"q": "HTTP & HTTPS", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/HTTP & HTTPS"}
+{"q": "UDP란?", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "알고리즘", "raw_topic": "Computer Science/Network/UDP"}
+{"q": "TCP (흐름제어/혼잡제어)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/TCP (흐름제어혼잡제어)"}
+{"q": "로드 밸런싱(Load Balancing)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "DevOps/인프라", "raw_topic": "Computer Science/Network/로드 밸런싱(Load Balancing)"}
+{"q": "DNS (Domain Name Server)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/DNS"}
+{"q": "TLS/SSL HandShake", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/TLS HandShake"}
+{"q": "Blocking/Non-blocking & Synchronous/Asynchronous", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/[Network] Blocking,Non-blocking & Synchronous,Asynchronous"}
+{"q": "3 way handshake & 4 way handshake", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/TCP 3 way handshake & 4 way handshake"}
+{"q": "Blocking I/O & Non-Blocking I/O", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/[Network] Blocking Non-Blocking IO"}
+{"q": "OSI 7 계층", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/OSI 7 계층"}
+{"q": "대칭키 & 공개키", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "네트워크", "raw_topic": "Computer Science/Network/대칭키 & 공개키"}
+{"q": "컴퓨터의 구성", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Computer Architecture/컴퓨터의 구성"}
+{"q": "캐시 메모리(Cache Memory)", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "운영체제", "raw_topic": "Computer Science/Computer Architecture/캐시 메모리(Cache Memory)"}
+{"q": "명령어 Cycle", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Computer Architecture/명령어 Cycle"}
+{"q": "패리티 비트 & 해밍 코드", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Computer Architecture/패리티 비트 & 해밍 코드"}
+{"q": "고정 소수점 & 부동 소수점", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Computer Architecture/고정 소수점 & 부동 소수점"}
+{"q": "ARM 프로세서", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Computer Architecture/ARM 프로세서"}
+{"q": "중앙처리장치(CPU) 작동 원리", "source": "gyoogle/tech-interview-for-developer", "license": "MIT", "category": "기타", "raw_topic": "Computer Science/Computer Architecture/중앙처리장치(CPU) 작동 원리"}
+{"q": "What is this?", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "README.md"}
+{"q": "면접에서 받았던 질문들", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "README.md"}
+{"q": "Part 1. CS", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "README.md"}
+{"q": "Part 2. Language", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "README.md"}
+{"q": "Part 3. 분야별 정리", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "README.md"}
+{"q": "그 외 좋은 자료 추천", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "README.md"}
+{"q": "(목차로 돌아가기)", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "README.md"}
+{"q": "Stack and Queue", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "DataStructure"}
+{"q": "Binary Heap", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "DataStructure"}
+{"q": "Red Black Tree", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "DataStructure"}
+{"q": "Hash Table", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "DataStructure"}
+{"q": "Graph", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "DataStructure"}
+{"q": "Part 2-1 Java", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "JVM 에 대해서, GC 의 원리", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Collection", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Annotation", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Reference", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Generic", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "final keyword", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Overriding vs Overloading", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Access Modifier", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Wrapper class", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "AutoBoxing", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Multi-Thread 환경에서의 개발", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "Java"}
+{"q": "Field member", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "동기화(Synchronized)", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "Java"}
+{"q": "ThreadLocal", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "Java"}
+{"q": "Personal Recommendation", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "JavaScript Event Loop", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "JavaScript"}
+{"q": "Hoisting", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "JavaScript"}
+{"q": "this 에 대해서", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "JavaScript"}
+{"q": "Promise", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "JavaScript"}
+{"q": "Arrow Function", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "JavaScript"}
+{"q": "프로세스와 스레드의 차이", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "OS"}
+{"q": "멀티스레드", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "OS"}
+{"q": "스케줄러", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "OS"}
+{"q": "CPU 스케줄러", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "OS"}
+{"q": "동기와 비동기의 차이", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "OS"}
+{"q": "프로세스 동기화", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "OS"}
+{"q": "메모리 관리 전략", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "OS"}
+{"q": "가상 메모리", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "OS"}
+{"q": "캐시의 지역성", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "OS"}
+{"q": "swap", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "OS"}
+{"q": "데이터베이스", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "데이터베이스", "raw_topic": "Database"}
+{"q": "정규화에 대해서", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "데이터베이스", "raw_topic": "Database"}
+{"q": "Transaction", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "데이터베이스", "raw_topic": "Database"}
+{"q": "교착상태", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "Database"}
+{"q": "Statement vs PreparedStatement", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "데이터베이스", "raw_topic": "Database"}
+{"q": "NoSQL", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "데이터베이스", "raw_topic": "Database"}
+{"q": "코딩 테스트를 위한 Tip", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm"}
+{"q": "문제 해결을 위한 전략적 접근", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm"}
+{"q": "Sorting Algorithm", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm"}
+{"q": "Prime Number Algorithm", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "알고리즘", "raw_topic": "Algorithm"}
+{"q": "브라우저의 동작 원리", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "Document Object Model", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "CORS", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "크로스 브라우징", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "웹 성능과 관련된 Issues", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "서버 사이드 렌더링 vs 클라이언트 사이드 렌더링", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "CSS Methodology", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "normalize.css vs reset.css", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "그 외 프론트엔드 개발 환경 관련", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "React/프론트", "raw_topic": "FrontEnd"}
+{"q": "HTTP 의 GET 과 POST 비교", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "네트워크", "raw_topic": "Network"}
+{"q": "TCP 3-way-handshake", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "네트워크", "raw_topic": "Network"}
+{"q": "TCP와 UDP의 비교", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "알고리즘", "raw_topic": "Network"}
+{"q": "HTTP 와 HTTPS", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "네트워크", "raw_topic": "Network"}
+{"q": "DNS Round Robin 방식", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "네트워크", "raw_topic": "Network"}
+{"q": "웹 통신의 큰 흐름", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "네트워크", "raw_topic": "Network"}
+{"q": "Singleton", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "디자인패턴", "raw_topic": "DesignPattern"}
+{"q": "Generator", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "클래스를 상속했을 때 메서드 실행 방식", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "GIL 과 그로 인한 성능 문제", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "GC 작동 방식", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "Celery", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "PyPy 가 CPython 보다 빠른 이유", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "메모리 누수가 발생할 수 있는 경우", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "운영체제", "raw_topic": "Python"}
+{"q": "Duck Typing", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "Timsort : Python의 내부 sort", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "가비지 컬렉션의 작동 방식 단락", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "좋은 코드란 무엇인가", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "Development_common_sense"}
+{"q": "객체 지향 프로그래밍이란 무엇인가", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "기타", "raw_topic": "Development_common_sense"}
+{"q": "RESTful API 란", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "네트워크", "raw_topic": "Development_common_sense"}
+{"q": "TDD 란 무엇이며 어떠한 장점이 있는가", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "테스트", "raw_topic": "Development_common_sense"}
+{"q": "Git 과 GitHub 에 대해서", "source": "JaeYeopHan/Interview_Question_for_Beginner", "license": "MIT", "category": "언어/기타", "raw_topic": "Development_common_sense"}
+{"q": "웹 통신의 큰 흐름: https://www.google.com/ 을 접속할 때 일어나는 일", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "TCP와 UDP의 차이점에 대해서 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "알고리즘", "raw_topic": "네트워크"}
+{"q": "TCP 3, 4 way handshake에 대해서 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "HTTP와 HTTPS의 차이점에 대해서 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "HTTPS에 대해서 설명하고 SSL Handshake에 대해서 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "GET과 POST의 차이점에 대해서 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "HTTP 메서드와 이것이 하는 역할에 대해서 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "RESTful이란 무엇이며, 이것에 대해서 아는대로 설명해보세요.(보충필요)", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "CORS란 무엇이며 이것에 대해서 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "OSI7계층과 그 존재 이유, TCP/IP 4계층에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "웹 서버 소프트웨어(Apache, Nginx)는 OSI 7계층 중 어디서 작동하는지 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "네트워크", "raw_topic": "네트워크"}
+{"q": "프로세스와 스레드의 차이를 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "컨텍스트 스위칭에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "동기와 비동기의 차이(블로킹, 넌블로킹) / 장단점에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "멀티스레드 프로그래밍에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "Thread-safe 하다는 의미와 설계하는 법을 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "프로세스 동기화에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "교착상태와 기아상태의 해결방법에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "세마포어와 뮤텍스의 차이에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "가상 메모리에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "캐시의 지역성에 대해 설명해보세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "프로세스 관련 용어를 설명해보세요. (알아만 둡시다.)", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "운영체제"}
+{"q": "데이터베이스에서 인덱스를 사용하는 이유 및 장단점에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "트랜잭션에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "ACID에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "정규화에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "JOIN에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "RDBMS vs NOSQL에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "Redis에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "Redis와 Memcached의 차이에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "Elastic Search에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "Elastic Search의 인덱스구조와 RDBMS의 인덱스 구조의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "Elastic Search의 키워드 검색과 RDBMS의 LIKE 검색의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "MongoDB에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "CAP 이론과, Eventual Consistency에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "데이터베이스"}
+{"q": "시간 복잡도를 계산해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "배열과 링크드 리스트의 차이를 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "List와 Set의 차이에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "Hash Function, HashTable에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "Stack, Queue에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "Heap, Priority Queue에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "Tree, Binary Tree, BST, AVL Tree에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "BST의 최악의 경우의 예와 시간복잡도에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "피보나치 수열을 코드로 구현하는 방법에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "DFS, BFS에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "자료구조", "raw_topic": "자료구조/알고리즘"}
+{"q": "정렬, 탐색에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "알고리즘", "raw_topic": "자료구조/알고리즘"}
+{"q": "비대칭키 암호화, 대칭키 암호화에 대해 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "암호학/보안(간단한 정도)"}
+{"q": "단방향 암호화에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "암호학/보안(간단한 정도)"}
+{"q": "JWT에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "암호학/보안(간단한 정도)"}
+{"q": "OAuth에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "암호학/보안(간단한 정도)"}
+{"q": "JWT와 OAuth의 차이는 무엇이 있을까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "암호학/보안(간단한 정도)"}
+{"q": "SQL Injection에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "암호학/보안(간단한 정도)"}
+{"q": "XSS에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "암호학/보안(간단한 정도)"}
+{"q": "CSRF에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "암호학/보안(간단한 정도)"}
+{"q": "스크립트 언어와 컴파일 언어를 나열하고 차이점을 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "컴파일러"}
+{"q": "JVM의 구조와 Java의 실행방식을 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "GC가 무엇인지, 필요한 이유는 무엇인지, 동작방식에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "컬렉션 프레임워크에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "제네릭에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "애노테이션에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "오버라이딩과 오버로딩이 무엇이며 어떤 차이가 있을까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "인터페이스와 추상클래스의 차이점에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "클래스는 무엇이고 객체는 무엇인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "정적(static)이란 무엇인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "자바의 원시타입들은 무엇이 있으며 각각 몇 바이트를 차지하나요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "접근 제어자의 종류와 이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "객체지향에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "SOLID(객체지향 5대원칙)에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "동일성(identity)와 동등성(equality)에 대해 설명해주세요. (equals(), ==)", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "원시타입과 참조타입의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "String, StringBuilder, StringBuffer 각각의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Checked Exception과 Unchecked Exception에 대해 설명해주세요. 스프링 트랜잭션 추상화에서 rollback 대상은 무엇일까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "데이터베이스", "raw_topic": "Java"}
+{"q": "Java8에서 추가된 기능에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "try-with-resource에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "강한 결합과 느슨한 결합이 무엇인지 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "직렬화와 역직렬화에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "자바의 동시성 이슈(공유자원 접근)에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Mutable 객체와 Immutable 객체의 차이점에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "자바에서 null을 안전하게 다루는 방법에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "JDK와 JRE의 차이점을 설명하세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Java"}
+{"q": "Spring DI/IoC는 어떻게 동작하나요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "Spring Bean이란 무엇인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "스프링 Bean의 생성 과정을 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "스프링 Bean의 Scope에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "IoC 컨테이너의 역할은 무엇이 있을까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "Spring"}
+{"q": "DI 종류는 어떤것이 있고, 이들의 차이는 무엇인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "Autowiring 과정에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "Spring Web MVC의 Dispatcher Servlet의 동작 원리에 대해서 간단히 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "프론트 컨트롤러 패턴이란 무엇인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "React/프론트", "raw_topic": "Spring"}
+{"q": "Servlet Filter와 Spring Interceptor의 차이는 무엇인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "Spring에서 CORS 에러를 해결하기 위한 방법을 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "Bean/Component 어노테이션에 대해서 설명해주시고, 둘의 차이점에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "POJO란 무엇인가요? Spring Framework에서 POJO는 무엇이 될 수 있을까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "Spring Web MVC에서 요청 마다 Thread가 생성되어 Controller를 통해 요청을 수행할텐데, 어떻게 1개의 Controller만 생성될 수 있을까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "Spring"}
+{"q": "Spring WEB MVC의 근간에는 Java Servlet 이 있는데요. Spring 은 Servlet을 어떻게 구성해서 이를 구현했을까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "Filter는 Servlet의 스펙이고, Interceptor는 Spring MVC의 스펙입니다. Spring Application에서 Filter와 Interceptor를 통해 예외를 처리할 경우 어떻게 해야 할까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "Spring Application을 구동할 때 메서드를 실행시키는 방법에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "의존성과 설정값을 생성자 인자로 주입해야 하는 이유에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "Spring"}
+{"q": "JPA 영속성 컨텍스트의 이점(5가지)을 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "JPA"}
+{"q": "JPA Propagation 전파단계를 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "JPA"}
+{"q": "JPA를 쓴다면 그 이유에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "JPA"}
+{"q": "N + 1 문제는 무엇이고 이것이 발생하는 이유와 이를 해결하는 방법을 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "JPA"}
+{"q": "nodeJS는 싱글 스레드인가 멀티 스레드인가?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "운영체제", "raw_topic": "nodeJS"}
+{"q": "참조복사(얕은복사) vs 값복사(깊은복사)", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "Spring/백엔드", "raw_topic": "nodeJS"}
+{"q": "List와 Tuple의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "파이썬 코루틴에 대해 아는대로 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "파이썬 데코레이터에 대해 아는대로 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "GIL에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "MRO에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "Magic Method에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "new와 init의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "repr와 str의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "r string과 u string에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "Call by Assignment에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "파이썬에서의 접근제어지시자에 대해 아는대로 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "global과 nonlocal 키워드의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "classmethod와 staticmethod의 차이에 대해 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "언어/기타", "raw_topic": "Python"}
+{"q": "대용량 트래픽에서 장애가 발생하면 어떻게 대응할 것인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "기타", "raw_topic": "트러블 슈팅"}
+{"q": "싱글톤 패턴에 대해서 설명해주세요.(생각보다 어려움)", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "디자인패턴", "raw_topic": "디자인 패턴"}
+{"q": "가교 패턴(브릿지 패턴)에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "디자인패턴", "raw_topic": "디자인 패턴"}
+{"q": "전략 패턴에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "디자인패턴", "raw_topic": "디자인 패턴"}
+{"q": "팩토리 메서드 패턴에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "디자인패턴", "raw_topic": "디자인 패턴"}
+{"q": "퍼사드 패턴에 대한 예를 들어주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "디자인패턴", "raw_topic": "디자인 패턴"}
+{"q": "테스트 코드에 대해서 어떻게 생각하고, 작성하나요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "테스트", "raw_topic": "테스트"}
+{"q": "TDD를 알고 있나요? TDD에 대해서 어떻게 생각하나요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "테스트", "raw_topic": "테스트"}
+{"q": "테스트 커버리지에 대해서 어떻게 생각하나요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "테스트", "raw_topic": "테스트"}
+{"q": "AWS 인프라를 구축해보았다면 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "인프라/클라우드"}
+{"q": "로드 밸런서에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "인프라/클라우드"}
+{"q": "리버스 프록시에 대해서 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "인프라/클라우드"}
+{"q": "Fault-tolerant(무정지) 시스템으로 가기 위해 필요한 방법에 대한 생각을 말해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "인프라/클라우드"}
+{"q": "Docker란 무엇이고 컨테이너 가상화를 왜 사용할까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "컨테이너"}
+{"q": "컨테이너 환경에서의 디버깅은 어떤식으로 하며 상대적으로 어려운 점은 무엇인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "컨테이너"}
+{"q": "CI/CD가 무엇인가요? 왜 CI/CD가 장점이 될까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "DevOps"}
+{"q": "DevOps가 무엇인지 설명해주세요.", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "DevOps"}
+{"q": "코드리뷰중 갈등이 있을 경우, 이를 어떻게 해결할 것인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "인성/협업", "raw_topic": "커뮤니케이션"}
+{"q": "어떤 기술이나 방법론이 좋아보일 때, 이를 어떻게 설득할 것인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "인성/협업", "raw_topic": "커뮤니케이션"}
+{"q": "일정이 예상보다 지연될 것 같습니다. 어떻게 해결하실 것인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "인성/협업", "raw_topic": "커뮤니케이션"}
+{"q": "팀원과의 갈등이 있었나요? 있었다면 어떻게 대처했나요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "인성/협업", "raw_topic": "커뮤니케이션"}
+{"q": "좋은 소스란, 좋은 코드, Clean Code란 어떤것인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "인성/협업", "raw_topic": "기타"}
+{"q": "코딩테스트의 해당 언어를 선택한 이유는 무엇인가요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "기타", "raw_topic": "기타"}
+{"q": "본인이 수행한 프로젝트 중 상용화 가능한 프로젝트가 있나요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "인성/협업", "raw_topic": "개인의 역량"}
+{"q": "기술을 습득할 때 어떤 식으로 습득하나요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "인성/협업", "raw_topic": "개인의 역량"}
+{"q": "protobuf에 대해서 알고계신가요? 이것은 왜 사용할까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "최신기술", "raw_topic": "최신기술에 관심이 있는지"}
+{"q": "gRPC는 무엇이며, RPC는 무엇인가요? 왜 쓸까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "최신기술", "raw_topic": "최신기술에 관심이 있는지"}
+{"q": "쿠버네티스가 무엇인가요? 왜 쿠버네티스를 쓸까요?", "source": "ksundong/backend-interview-question", "license": "CC BY-NC-SA", "category": "DevOps/인프라", "raw_topic": "최신기술에 관심이 있는지"}
+{"q": "대칭키와 비대칭키 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "언어/기타", "raw_topic": "security"}
+{"q": "패스워드 암호화 방법", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "언어/기타", "raw_topic": "security"}
+{"q": "CSRF 공격", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "언어/기타", "raw_topic": "security"}
+{"q": "XSS 공격", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "언어/기타", "raw_topic": "security"}
+{"q": "함수 선언식과 함수 표현식", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "변수 선언 방식 const와 let", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "화살표 함수", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "향상된 객체 리터럴", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "Modules", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "Destructuring", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "Spread Operator", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "this", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "Async Await", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "React/프론트", "raw_topic": "javascript"}
+{"q": "스프링 프레임워크란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "Spring Spring MVC Spring Boot의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "Bean이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "Container란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "IoC란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "MVC 패턴이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "AOP란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "POJO", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "DAO와 DTO의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "Spring JDBC를 이용한 데이터 접근", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "Filter와 Interceptor 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "spring"}
+{"q": "멀티 프로세스 대신 멀티 스레드를 사용하는 이유", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "Thread-safe", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "동기화 객체의 종류", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "뮤텍스와 세마포어의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "동기와 비동기", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "교착상태의 개념과 조건", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "사용자 수준 스레드와 커널 수준 스레드", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "외부 단편화와 내부 단편화", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "Swapping", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "os"}
+{"q": "java 프로그래밍이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "Java SE와 Java EE 애플리케이션 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java와 c/c++의 차이점", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java 언어의 장단점", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java의 접근 제어자의 종류와 특징", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java의 데이터 타입", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "OOP의 4가지 특징", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "OOP의 5대 원칙", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "객체지향 프로그래밍과 절차지향 프로그래밍의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "객체지향이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java의 non-static 멤버와 static 멤버의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "question:java의 main 메서드가 static인 이유", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java의 final 키워드", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java의 제네릭과 c++의 템플릿의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java의 가비지 컬렉션 처리 방법", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java 직렬화와 역직렬화란 무엇인가", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "클래스 객체 인스턴스의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "객체란 무엇인가", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "오버로딩과 오버라이딩의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "인터페이스와 추상 클래스의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "JVM 구조", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "Java Collections Framework", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java Map 인터페이스 구현체의 종류", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java Set 인터페이스 구현체의 종류", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java List 인터페이스 구현체의 종류", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "동기화와 비동기화의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java에서 ==와 equals()의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "java의 리플렉션 이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "Stream이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "Lambda란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "java"}
+{"q": "정규화 1차 2차 3차 BCNF", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "트랜잭션이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "트랜잭션 격리 수준", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "Index란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "Statement와 PrepareStatement", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "RDBMS와 NoSQL", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "효과적인 쿼리 저장", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "옵티마이저란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "Replication", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "파티셔닝", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "ORM이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "JDBC", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "db"}
+{"q": "TCP IP의 개념", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "TCP와 UDP", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "TCP와 UDP의 헤더 분석", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "TCP의 3 way handshake와 4 way handshake", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "HTTP 요청 응답 헤더", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "HTTP와 HTTPS 동작 과정", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "CORS란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "GET 메서드와 POST 메서드", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "쿠키와 세션", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "REST와 RESTful의 개념", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "소켓이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "Socket.io와 WebSocket의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "Frame Packet Segment Datagram", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "network"}
+{"q": "title", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "template"}
+{"q": "디자인 패턴의 개념과 종류", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "designpattern"}
+{"q": "Strategy 패턴", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "designpattern"}
+{"q": "Template Method 패턴", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "designpattern"}
+{"q": "Factory Method 패턴", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "designpattern"}
+{"q": "MVC1 패턴과 MVC2 패턴", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "designpattern"}
+{"q": "BigO", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "알고리즘", "raw_topic": "algorithm"}
+{"q": "DFS와 BFS의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "알고리즘", "raw_topic": "algorithm"}
+{"q": "Fibonacci에서의 재귀 동적프로그래밍 반복의 세 가지 방식에 대한 시간복잡도와 공간복잡도", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "알고리즘", "raw_topic": "algorithm"}
+{"q": "정렬 알고리즘의 종류와 개념", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "알고리즘", "raw_topic": "algorithm"}
+{"q": "Greedy 알고리즘", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "알고리즘", "raw_topic": "algorithm"}
+{"q": "MST란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "알고리즘", "raw_topic": "algorithm"}
+{"q": "Kruskal MST 알고리즘", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "알고리즘", "raw_topic": "algorithm"}
+{"q": "Prim MST 알고리즘", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "알고리즘", "raw_topic": "algorithm"}
+{"q": "TDD란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "웹 브라우저에서 서버로 어떤 페이지를 요청하면 일어나는 일련의 과정을 설명", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "컴파일러와 인터프리터", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "프레임워크와 라이브러리의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "64bit CPU와 32bit CPU 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "CVS, SVN, Git", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "Git Branch 종류", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "애자일 방법론이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "Servlet과 JSP", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "Redis와 Memcached의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "Maven과 Gradle의 차이", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "Blocking과 Non-Blocking", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "Blocking, Asynchronous", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "이벤트 기반 프로그래밍이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "Mock이란", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "etc"}
+{"q": "Array", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "datastructure"}
+{"q": "Stack", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "datastructure"}
+{"q": "Queue", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "datastructure"}
+{"q": "그래프와 트리의 차이점", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "datastructure"}
+{"q": "B+ Tree", "source": "WeareSoft/tech-interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "datastructure"}
+{"q": "가상화가 무엇이고, 이것이 가상머신과 어떠한 차이가 있는지 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "CI/CD 를 사용해 본 경험이 있나요? 있다면 간단하게 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "DevOps/인프라", "raw_topic": "05-ETC.md"}
+{"q": "static 키워드는 어떤 의미를 갖나요? (본인이 사용하는 언어에서 없다면 패스...)", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "객체지향 프로그래밍이 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "프레임워크와 라이브러리의 차이에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "Call By Value와 Call By Reference의 차이를 본인의 언어를 기반으로 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "순수함수가 무엇인지를 함수형 프로그래밍 매커니즘과 연관지어 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "MVC 패턴이 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "05-ETC.md"}
+{"q": "디자인 패턴이 무엇인지 설명해주고, 대표적인 디자인 패턴에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "05-ETC.md"}
+{"q": "GC에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "32비트와 64비트의 차이는 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "인증과 인가의 차이에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "JWT 인증 방식이 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "암호화 알고리즘에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "언어/기타", "raw_topic": "05-ETC.md"}
+{"q": "문자열 인코딩에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md"}
+{"q": "Git에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "언어/기타", "raw_topic": "05-ETC.md"}
+{"q": "그렇다면 Docker는 둘 중 어디에 속하나요? 왜 사람들이 Docker를 많이 채택할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "DevOps/인프라", "raw_topic": "05-ETC.md#followup"}
+{"q": "하나의 Host OS에서 돌아간다면 충분히 한 컨테이너가 다른 컨테이너에 간섭할 수 있는 위험이 있지 않을까요? 이를 어떻게 방어할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "DevOps/인프라", "raw_topic": "05-ETC.md#followup"}
+{"q": "Docker 위에 Docker를 올릴 순 없을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "DevOps/인프라", "raw_topic": "05-ETC.md#followup"}
+{"q": "컴파일 할 때, static 키워드가 붙은 변수, 함수는 어떻게 처리되나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "Java에서 static과 static final은 어떤 차이를 갖나요? final과 static final은요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "05-ETC.md#followup"}
+{"q": "클래스가 있는 언어는 반드시 객체지향 언어라고 할 수 있을까요? 그 반대는 성립하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "사실 이 질문에는 약간의 낚시가 있습니다. 과연 모든 언어에 저 개념이 존재할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "Side Effect가 무엇인가요? 이를 모두 없애는 프로그래밍이 이상적이라고 할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "왜 함수형 프로그래밍 매커니즘을 사용한다고 생각하시나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "순수함수는 Thread Safe 한가요? 왜 그럴까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "05-ETC.md#followup"}
+{"q": "다른 아키텍쳐 패턴은 없나요? MVC랑 비교해서 어떤 차이가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "05-ETC.md#followup"}
+{"q": "Singleton이 하나의 객체를 생성한다는 것을 어떻게 보장할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "디자인패턴", "raw_topic": "05-ETC.md#followup"}
+{"q": "본인이 사용하는 언어에서는 GC를 어떻게 구현했나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "GC는 어떤 영역에 있는 데이터를 관리하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "32비트에서 가용한 메모리의 크기는 최대 4GB라고 하는데, 왜 그런걸까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "05-ETC.md#followup"}
+{"q": "Signature는 어떻게 만들어지나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "만약 Access Token이 탈취되면, 어떻게 대응할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "반대로 Refresh Token이 탈취되면, 어떻게 대응해야 할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "Base64 인코딩은 일반적인 문자열 인코딩과는 달리, 사용자가 읽기 어려운 알파벳과 숫자 조합으로 변경합니다. 이를 사용하는 이유는 무엇일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "기타", "raw_topic": "05-ETC.md#followup"}
+{"q": "Key (기본키, 후보키, 슈퍼키 등등...) 에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "RDB와 NoSQL의 차이에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "트랜잭션이 무엇이고, ACID 원칙에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "트랜잭션 격리 레벨에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "인덱스가 무엇이고, 언제 사용하는지 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "RDBMS, NoSQL에서의 클러스터링/레플리케이션 방식에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "정규화가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "View가 무엇이고, 언제 사용할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "DB Join이 무엇인지 설명하고, 각각의 종류에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "B-Tree와 B+Tree에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "DB Locking에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "트래픽이 높아질 때, DB는 어떻게 관리를 할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "Schema가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "DB의 Connection Pool에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "Table Full Scan, Index Range Scan에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "SQL Injection에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md"}
+{"q": "기본키는 수정이 가능한가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "사실 MySQL의 경우, 기본키를 설정하지 않아도 테이블이 만들어집니다. 어떻게 이게 가능한 걸까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "외래키 값은 NULL이 들어올 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "어떤 칼럼의 정의에 UNIQUE 키워드가 붙는다고 가정해 봅시다. 이 칼럼을 활용한 쿼리의 성능은 그렇지 않은 것과 비교해서 어떻게 다를까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "NoSQL의 강점과, 약점이 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "ACID 원칙 중, Durability를 DBMS는 어떻게 보장하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "트랜잭션을 사용해 본 경험이 있나요? 어떤 경우에 사용할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "읽기에는 트랜잭션을 걸지 않아도 될까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "모든 DBMS가 4개의 레벨을 모두 구현하고 있나요? 그렇지 않다면 그 이유는 무엇일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "그런데, 스토리지 엔진이 정확히 무엇을 하는 건가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "일반적으로 인덱스는 수정이 잦은 테이블에선 사용하지 않기를 권합니다. 왜 그럴까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "앞 꼬리질문에 대해, 그렇다면 인덱스에서 사용하지 않겠다고 선택한 값은 위 정책을 그대로 따라가나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "기본키는 인덱스라고 할 수 있을까요? 그렇지 않다면, 인덱스와 기본키는 어떤 차이가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "그렇다면 외래키는요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "인덱스가 데이터의 물리적 저장에도 영향을 미치나요? 그렇지 않다면, 데이터는 어떤 순서로 물리적으로 저장되나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "우리가 아는 RDB가 아닌 NoSQL (ex. Redis, MongoDB 등)는 인덱스를 갖고 있나요? 만약 있다면, RDB의 인덱스와는 어떤 차이가 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "(A, B) 와 같은 방식으로 인덱스를 설정한 테이블에서, A 조건 없이 B 조건만 사용하여 쿼리를 요청했습니다. 해당 쿼리는 인덱스를 탈까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "이러한 분산 환경에선, 트랜잭션을 어떻게 관리할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "마스터, 슬레이브 데이터 동기화 전 까지의 데이터 정합성을 지키는 방법은 무엇이 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "샤딩 방식은 무엇인가요? 만약 본인이 DB를 분산해서 관리해야 한다면, 레플리케이션 방식과 샤딩 방식 중 어떤 것을 사용할 것 같나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "그렇다면, View의 값을 수정해도 실제 테이블에는 반영되지 않나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "그렇다면 입력한 쿼리에서 어떤 구현 방식을 사용하는지는 어떻게 알 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "앞 질문들을 통해 인덱스의 중요성을 알 수 있었는데, 그렇다면 JOIN의 성능도 인덱스의 유무의 영향을 받나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "그렇다면, B+Tree가 B-Tree에 비해 반드시 좋다고 할 수 있을까요? 그렇지 않다면 어떤 단점이 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "DB에서 RBT를 사용하지 않고, B-Tree/B+Tree를 사용하는 이유가 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "물리적인 Lock을 건다면, 만약 이를 수행중인 요청에 문제가 생겨 비정상 종료되면 Lock이 절대 해제되지 않는 문제가 생길 수도 있을 것 같습니다. DB는 이를 위한 해결책이 있나요? 없다면, 우리가 이 문제를 해결할 수 없을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "DB 서버를 분산하지 않고, 트래픽을 감당할 수 있는 방법은 없을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "가끔은 인덱스를 타는 쿼리임에도 Table Full Scan 방식으로 동작하는 경우가 있습니다. 왜 그럴까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "COUNT (개수를 세는 쿼리) 는 어떻게 동작하나요? COUNT(1), COUNT(), COUNT(column) 의 동작 과정에는 차이가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "그렇다면, 우리가 서버 개발 과정에서 사용하는 수많은 DB 라이브러리들은 이 문제를 어떻게 해결할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "데이터베이스", "raw_topic": "04-DATABASE.md#followup"}
+{"q": "시스템 콜이 무엇인지 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "인터럽트가 무엇인지 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "프로세스가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "프로세스 주소공간에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "단기, 중기, 장기 스케쥴러에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "컨텍스트 스위칭 시에는 어떤 일들이 일어나나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "프로세스 스케줄링 알고리즘에는 어떤 것들이 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "뮤텍스와 세마포어의 차이점은 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "Deadlock 에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "프로그램이 컴파일 되어, 실행되는 과정을 간략하게 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "IPC가 무엇이고, 어떤 종류가 있는지 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "Thread Safe 하다는 것은 어떤 의미인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "Thread Pool, Monitor, Fork-Join에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "캐시 메모리 및 메모리 계층성에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "메모리의 연속할당 방식 세 가지를 설명해주세요. (first-fit, best-fit, worst-fit)", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "Thrashing 이란 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "가상 메모리란 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "세그멘테이션과 페이징의 차이점은 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "TLB는 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "동기화를 구현하기 위한 하드웨어적인 해결 방법에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "페이지 교체 알고리즘에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "File Descriptor와, File System에 에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "동기와 비동기, 블로킹과 논블로킹의 차이에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md"}
+{"q": "왜 유저모드와 커널모드를 구분해야 하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "서로 다른 시스템 콜을 어떻게 구분할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "인터럽트는 어떻게 처리하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "동시에 두 개 이상의 인터럽트가 발생하면, 어떻게 처리해야 하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "PCB가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "그렇다면, 스레드는 PCB를 갖고 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "리눅스에서, 프로세스와 스레드는 각각 어떻게 생성될까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "자식 프로세스가 상태를 알리지 않고 죽거나, 부모 프로세스가 먼저 죽게 되면 어떻게 처리하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "초기화 하지 않은 변수들은 어디에 저장될까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "일반적인 주소공간 그림처럼, Stack과 Heap의 크기는 매우 크다고 할 수 있을까요? 그렇지 않다면, 그 크기는 언제 결정될까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Stack과 Heap 공간에 대해, 접근 속도가 더 빠른 공간은 어디일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "다음과 같이 공간을 분할하는 이유가 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "스레드의 주소공간은 어떻게 구성되어 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "IPC의 Shared Memory 기법은 프로세스 주소공간의 어디에 들어가나요? 그런 이유가 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "스택과 힙영역의 크기는 언제 결정되나요? 프로그램 개발자가 아닌, 사용자가 이 공간의 크기를 수정할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "현대 OS에는 단기, 중기, 장기 스케쥴러를 모두 사용하고 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "preemptive/non-preemptive 에서 존재할 수 없는 상태가 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Memory가 부족할 경우, Process는 어떠한 상태로 변화할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "프로세스와 스레드는 컨텍스트 스위칭이 발생했을 때 어떤 차이가 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "컨텍스트 스위칭이 발생할 때, 기존의 프로세스 정보는 커널스택에 어떠한 형식으로 저장되나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "컨텍스트 스위칭은 언제 일어날까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "싱글 스레드 CPU 에서 상시로 돌아가야 하는 프로세스가 있다면, 어떤 스케쥴링 알고리즘을 사용하는 것이 좋을까요? 또 왜 그럴까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "타 스케쥴러와 비교하여, Multi-level Feedback Queue는 어떤 문제점들을 해결한다고 볼 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "FIFO 스케쥴러는 정말 쓸모가 없는 친구일까요? 어떤 시나리오에 사용하면 좋을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "우리는 스케줄링 알고리즘을 \"프로세스\" 스케줄링 알고리즘이라고 부릅니다. 스레드는 다른 방식으로 스케줄링을 하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "유저 스레드와 커널 스레드의 스케쥴링 알고리즘은 똑같을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Lock을 얻기 위해 대기하는 프로세스들은 Spin Lock 기법을 사용할 수 있습니다. 이 방법의 장단점은 무엇인가요? 단점을 해결할 방법은 없을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "뮤텍스와 세마포어 모두 커널이 관리하기 때문에, Lock을 얻고 방출하는 과정에서 시스템 콜을 호출해야 합니다. 이 방법의 장단점이 있을까요? 단점을 해결할 수 있는 방법은 없을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "그렇다면 3가지만 충족하면 왜 Deadlock 이 발생하지 않을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "어떤 방식으로 예방할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "왜 현대 OS는 Deadlock을 처리하지 않을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Python 같은 언어는 CPython, Jython, PyPy등의 다양한 구현체가 있습니다. 각각은 어떤 차이가 있을까요? 또한, 실행되는 과정 또한 다를까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "우리는 흔히 fork(), exec() 시스템 콜을 사용하여 프로세스를 적재할 수 있다고 배웠습니다. 로더의 역할은 이 시스템 콜과 상관있는 걸까요? 아니면 다른 방식으로 프로세스를 적재할 수 있는 건가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "메시지 큐는 단방향이라고 할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Thread Safe 를 보장하기 위해 어떤 방법을 사용할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Race Condition 이 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Thread Safe를 구현하기 위해 반드시 락을 사용해야 할까요? 그렇지 않다면, 어떤 다른 방법이 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Thread Pool을 사용한다고 가정하면, 어떤 기준으로 스레드의 수를 결정할 것인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "어떤 데이터를 정렬 하려고 합니다. 어떤 방식의 전략을 사용하는 것이 가장 안전하면서도 좋은 성능을 낼 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "캐시 메모리는 어디에 위치해 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "캐시에 올라오는 데이터는 어떻게 관리되나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "캐시간의 동기화는 어떻게 이루어지나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "worst-fit 은 언제 사용할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "성능이 가장 좋은 알고리즘은 무엇일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "Thrashing 발생 시, 어떻게 완화할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "가상 메모리가 가능한 이유가 무엇일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "페이지 크기가 커지면, 페이지 폴트가 더 많이 발생한다고 할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "세그멘테이션 방식을 사용하고 있다면, 가상 메모리를 사용할 수 없을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "어떤 주소공간이 있을 때, 이 공간이 수정 가능한지 확인할 수 있는 방법이 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "32비트에서, 페이지의 크기가 1kb 이라면 페이지 테이블의 최대 크기는 몇 개일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "C/C++ 개발을 하게 되면 Segmentation Fault 라는 에러를 접할 수 있을텐데, 이 에러는 세그멘테이션/페이징과 어떤 관계가 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "TLB를 쓰면 왜 빨라지나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "MMU가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "TLB와 MMU는 어디에 위치해 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "코어가 여러개라면, TLB는 어떻게 동기화 할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "volatile 키워드는 어떤 의미가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "싱글코어가 아니라 멀티코어라면, 어떻게 동기화가 이뤄질까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "21. 페이지 교체 알고리즘에 대해 설명해 주세요. LRU 알고리즘은 어떤 특성을 이용한 알고리즘이라고 할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "LRU 알고리즘을 구현한다면, 어떻게 구현할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "I-Node가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "프로그래밍 언어 상에서 제공하는 파일 관련 함수 (Python - open(), Java - BufferedReader/Writer 등)은, 파일을 어떤 방식으로 읽어들이나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "그렇다면, 동기이면서 논블로킹이고, 비동기이면서 블로킹인 경우는 의미가 있다고 할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "논블로킹 I/O를 수행한다고 하면, 그 결과를 어떻게 수신할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "운영체제", "raw_topic": "02-OPERATING_SYSTEM.md#followup"}
+{"q": "쿠키와 세션의 차이에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "HTTP 응답코드에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "HTTP Method 에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "HTTP에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "웹소켓과 소켓 통신의 차이에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "HTTP/1.1과 HTTP/2의 차이점은 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "TCP와 UDP의 차이에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "DHCP가 무엇인지 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "IP 주소는 무엇이며, 어떤 기능을 하고 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "OSI 7계층에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "3-Way Handshake에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "www.github.com을 브라우저에 입력하고 엔터를 쳤을 때, 네트워크 상 어떤 일이 일어나는지 최대한 자세하게 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "DNS에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "SOP 정책에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "Stateless와 Connectionless에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "라우터 내의 포워딩 과정에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "로드밸런서가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "서브넷 마스크와, 게이트웨이에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "멀티플렉싱과 디멀티플렉싱에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "XSS에 대해서 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md"}
+{"q": "Stateless의 의미를 살펴보면, 세션은 적절하지 않은 인증 방법 아닌가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "규모가 커져 서버가 여러 개가 된다면, 세션을 어떻게 관리할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "401 (Unauthorized) 와 403 (Forbidden)은 의미적으로 어떤 차이가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "GET과 POST의 차이는 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "POST와 PUT, PATCH의 차이는 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "HTTP 1.1 이후로, GET에도 Body에 데이터를 실을 수 있게 되었습니다. 그럼에도 불구하고 왜 아직도 이런 방식을 지양하는 것일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "왜 HTTPS Handshake 과정에서는 인증서를 사용하는 것 일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "SSL과 TLS의 차이는 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "소켓과 포트의 차이가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "여러 소켓이 있다고 할 때, 그 소켓의 포트 번호는 모두 다른가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "사용자의 요청이 무수히 많아지면, 소켓도 무수히 생성되나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "Checksum이 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "TCP와 UDP 중 어느 프로토콜이 Checksum을 수행할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "그렇다면, Checksum을 통해 오류를 정정할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "왜 HTTP는 TCP를 사용하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "그렇다면, 왜 HTTP/3 에서는 UDP를 사용하나요? 위에서 언급한 UDP의 문제가 해결되었나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "그런데, 브라우저는 어떤 서버가 TCP를 쓰는지 UDP를 쓰는지 어떻게 알 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "본인이 새로운 통신 프로토콜을 TCP나 UDP를 사용해서 구현한다고 하면, 어떤 기준으로 프로토콜을 선택하시겠어요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DHCP는 몇 계층 프로토콜인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DHCP는 어떻게 동작하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DHCP에서 UDP를 사용하는 이유가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DHCP에서, IP 주소 말고 추가로 제공해주는 정보가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DHCP의 유효기간은 얼마나 긴가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "IPv6는 IPv4의 주소 고갈 문제를 해결하기 위해 만들어졌지만, 아직도 수많은 기기가 IPv4를 사용하고 있습니다. 고갈 문제를 어떻게 해결할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "수많은 사람들이 유동 IP를 사용하고 있지만, 수많은 공유기에서는 고정 주소를 제공하는 기능이 이미 존재합니다. 어떻게 가능한 걸까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "IPv4를 사용하는 장비와 IPv6를 사용하는 같은 네트워크 내에서 통신이 가능한가요? 가능하다면 어떤 방법을 사용하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "IP가 송신자와 수신자를 정확하게 전송되는 것을 보장해 주나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "IPv4에서 수행하는 Checksum과 TCP에서 수행하는 Checksum은 어떤 차이가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "TTL(Hop Limit)이란 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "ACK, SYN 같은 정보는 어떻게 전달하는 것 일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "두 호스트가 동시에 연결을 시도하면, 연결이 가능한가요? 가능하다면 어떻게 통신 연결을 수행하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "위 질문과 모순될 수 있지만, 3-Way Handshake의 속도 문제 때문에 이동 수를 줄이는 0-RTT 기법을 많이 적용하고 있습니다. 어떤 방식으로 가능한 걸까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "패킷이 4-way handshake 목적인지 어떻게 파악할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "빨리 끊어야 할 경우엔, (즉, 4-way Handshake를 할 여유가 없다면) 어떻게 종료할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "4-Way Handshake 과정에서 중간에 한쪽 네트워크가 강제로 종료된다면, 반대쪽은 이를 어떻게 인식할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "왜 종료 후에 바로 끝나지 않고, TIMEWAIT 상태로 대기하는 것 일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DNS 쿼리를 통해 얻어진 IP는 어디를 가리키고 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "URL, URI, URN은 어떤 차이가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DNS는 몇 계층 프로토콜인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "UDP와 TCP 중 어떤 것을 사용하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DNS Recursive Query, Iterative Query가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "DNS 쿼리 과정에서 손실이 발생한다면, 어떻게 처리하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "캐싱된 DNS 쿼리가 잘못 될 수도 있습니다. 이 경우, 어떻게 에러를 보정할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "hosts 파일은 어떤 역할을 하나요? DNS와 비교하였을 때 어떤 것이 우선순위가 더 높나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "CORS 정책이 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "왜 HTTP는 Stateless 구조를 채택하고 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "Connectionless의 논리대로면 성능이 되게 좋지 않을 것으로 보이는데, 해결 방법이 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "TCP의 keep-alive와 HTTP의 keep-alive의 차이는 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "라우팅과 포워딩의 차이는 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "로드밸런싱 대상이 되는 장치중 일부 장치가 문제가 생겨 접속이 불가능하다고 가정해 봅시다. 이 경우, 로드밸런서가 해당 장비로 요청을 보내지 않도록 하려면 어떻게 해야 할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "그렇다면, 255.0.255.0 같은 꼴의 서브넷 마스크도 가능한가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "CSRF랑 XSS는 어떤 차이가 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "XSS는 프론트엔드에서만 막을 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "네트워크", "raw_topic": "03-NETWORK.md#followup"}
+{"q": "JVM이 정확히 무엇이고, 어떤 기능을 하는지 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "final 키워드를 사용하면, 어떤 이점이 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "리플렉션에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "static class와 static method를 비교해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "Java의 Exception에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "Synchronized 키워드에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "Java Stream에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "Java의 GC에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "equals()와 hashcode()에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "IoC와 DI에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "AOP에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "Spring 에서 Interceptor와 Servlet Filter에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "DispatcherServlet 의 역할에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "JPA와 같은 ORM을 사용하는 이유가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "@Transactional 은 어떤 기능을 하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "Java 에서 Annotation 은 어떤 기능을 하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "Tomcat이 정확히 어떤 역할을 하는 도구인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md"}
+{"q": "그럼, 자바 말고 다른 언어는 JVM 위에 올릴 수 없나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "반대로 JVM 계열 언어를 일반적으로 컴파일해서 사용할 순 없나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "JVM과 내부에서 실행되고 있는 프로그램은 부모 프로세스 - 자식 프로세스 관계를 갖고 있다고 봐도 무방한가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "그렇다면 컴파일 과정에서, final 키워드는 다르게 취급되나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "왜 클래스는 단일 상속만 가능한데, 인터페이스는 2개 이상 구현이 가능할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "의미만 들어보면 리플렉션은 보안적인 문제가 있을 가능성이 있어보이는데, 실제로 그렇게 생각하시나요? 만약 그렇다면, 어떻게 방지할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "리플렉션을 언제 활용할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "static 을 사용하면 어떤 이점을 얻을 수 있나요? 어떤 제약이 걸릴까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "예외처리가 성능에 큰 영향을 미치나요? 만약 그렇다면, 어떻게 하면 부하를 줄일 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "효율적인 코드 작성 측면에서, Synchronized는 좋은 키워드일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "Stream은 병렬처리 할 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "가끔 외부 변수를 사용할 때, final 키워드를 붙여서 사용하는데 왜 그럴까요? 꼭 그래야 할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "finalize() 를 수동으로 호출하는 것은 왜 문제가 될 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "어떤 변수의 값이 null이 되었다면, 이 값은 GC가 될 가능성이 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "본인이 hashcode() 를 정의해야 한다면, 어떤 점을 염두에 두고 구현할 것 같으세요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "후보 없이 특정 기능을 하는 클래스가 딱 한 개하면, 구체 클래스를 그냥 사용해도 되지 않나요? 그럼에도 불구하고 왜 Spring에선 Bean을 사용 할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "프로토타입 빈은 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "@Aspect는 어떻게 동작하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "설명만 들어보면 인터셉터만 쓰는게 나아보이는데, 아닌가요? 필터는 어떤 상황에 사용 해야 하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "여러 요청이 들어온다고 가정할 때, DispatcherServlet은 한번에 여러 요청을 모두 받을 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "수많은 @Controller 를 DispatcherServlet은 어떻게 구분 할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "영속성은 어떤 기능을 하나요? 이게 진짜 성능 향상에 큰 도움이 되나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "@Transactional(readonly=true) 는 어떤 기능인가요? 이게 도움이 되나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "그런데, 읽기에 트랜잭션을 걸 필요가 있나요? @Transactional을 안 붙이면 되는거 아닐까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "별 기능이 없는 것 같은데, 어떻게 Spring 에서는 Annotation 이 그렇게 많은 기능을 하는 걸까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "Lombok의 @Data를 잘 사용하지 않는 이유는 무엇일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "혹시 Netty에 대해 들어보셨나요? 왜 이런 것을 사용할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "Spring/백엔드", "raw_topic": "07-JAVA_SPRING.md#followup"}
+{"q": "시간복잡도와 공간복잡도에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "링크드 리스트에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "스택과 큐에 대해서 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "해시 자료구조에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "트리와 이진트리, 이진탐색트리에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "BBST (Balanced Binary Search Tree) 와, 그 종류에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "정렬 알고리즘에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "그래프 자료구조에 대해 설명하고, 이를 구현할 수 있는 두 방법에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "그래프에서, 최단거리를 구하는 방법에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "재귀함수에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "MST가 무엇이고, 어떻게 구할 수 있을지 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "Thread Safe 한 자료구조가 있을까요? 없다면, 어떻게 Thread Safe 하게 구성할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "문자열을 저장하고, 처리하는 주요 자료구조 및 알고리즘 (Trie, KMP, Rabin Karp 등) 에 대해 설명해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "이진탐색이 무엇인지 설명하고, 시간복잡도를 증명해 보세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "그리디 알고리즘과 동적 계획법을 비교해 주세요.", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md"}
+{"q": "다른 것을 사용하지 않고, Big-O를 사용하는 이유가 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "O(1)은 O(N^2) 보다 무조건적으로 빠른가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "시간복잡도를 유지하면서, 배열로 스택과 큐를 구현할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "Deque는 어떻게 구현할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "(C++ 한정) Deque의 Random Access 시간복잡도는 O(1) 입니다. 이게 어떻게 가능한걸까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "값이 주어졌을 때, 어떻게 하면 충돌이 최대한 적은 해시 함수를 설계할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "해시값이 충돌했을 때, 어떤 방식으로 처리할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "본인이 사용하는 언어에서는, 어떤 방식으로 해시 충돌을 처리하나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "Load Factor에 대해 설명해 주세요. 본인이 사용하는 언어에서의 해시 자료구조는 Load Factor에 관련한 정책이 어떻게 구성되어 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "그래프와 트리의 차이가 무엇인가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "이진탐색트리에서 중위 탐색을 하게 되면, 그 결과는 어떤 의미를 가지나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "이진탐색트리의 값 삽입, 삭제 방법에 대해 설명하고, 어떤식으로 값을 삽입하면 편향이 발생할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "힙을 배열로 구현한다고 가정하면, 어떻게 값을 저장할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "힙 정렬의 시간복잡도는 어떻게 되나요? Stable 한가요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "Red Black Tree는 어떻게 균형을 유지할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "2-3-4 Tree, AVL Tree 등의 다른 BBST 가 있음에도, 왜 Red Black Tree가 많이 사용될까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "Merge Sort를 재귀를 사용하지 않고 구현할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "값이 거의 정렬되어 있거나, 아예 정렬되어 있다면, 위 세 알고리즘의 성능 비교 결과는 달라질까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "본인이 사용하고 있는 언어에선, 어떤 정렬 알고리즘을 사용하여 정렬 함수를 제공하고 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "정렬해야 하는 데이터는 50G 인데, 메모리가 4G라면, 어떤 방식으로 정렬을 진행할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "정점의 개수가 N개, 간선의 개수가 N^3 개라면, 어떤 방식으로 구현하는 것이 효율적일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "다익스트라 알고리즘에서, 힙을 사용하지 않고 구현한다면 시간복잡도가 어떻게 변화할까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "정점의 개수가 N개, 간선의 개수가 N^3 개라면, 어떤 알고리즘이 효율적일까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "A 알고리즘에 대해 설명해 주세요. 이 알고리즘은 다익스트라와 비교해서 어떤 성능을 낼까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "Kruskal 과 Prim 중, 어떤 것이 더 빠를까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "배열의 길이를 알고 있다면, 조금 더 빠른 Thread Safe 한 연산을 만들 순 없을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "사용하고 있는 언어의 자료구조는 Thread Safe 한가요? 그렇지 않다면, Thread Safe 한 Wrapped Data Structure 를 제공하고 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "Lower Bound, Upper Bound 는 무엇이고, 이를 어떻게 구현할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "기존 이진탐색 로직에서 부등호의 범위가 바뀐다면, (ex. <= 라면 <로, <이라면 <= 로) 결과가 달라질까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "그렇다면, 어떤 경우에 각각의 기법을 사용할 수 있을까요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
+{"q": "그렇다면, 동적 계획법으로 풀 수 있는 모든 문제는 재귀로 변환하여 풀 수 있나요?", "source": "VSFe/Tech-Interview", "license": "no-explicit (internal-RAG only)", "category": "자료구조", "raw_topic": "01-DATA_STRUCTURE_ALGORITHM.md#followup"}
